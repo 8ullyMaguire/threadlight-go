@@ -40,6 +40,8 @@ Threadlight is built to connect, not to isolate. The shared blocklist can alread
 
 **Scope note (2026-11-23):** that sentence describes the JSON blocklist, not federation. The product spec records "No federation (single-instance, self-contained community)" and `docs/src/feature-roadmap.md` names the missing inbox, outbox, webfinger and HTTP Signatures. ActivityPub below is future work, not a shipped capability.
 
+**Estate decision (2026-11-23):** Gravity is the estate's single federated link-aggregation platform. piefed-rs is an unmodified upstream mirror, not an estate product. Threadlight federation stays out of scope; no third federated link platform is planned, and this note is not a retirement order.
+
 The really exciting work is still ahead. ActivityPub federation will let Threadlight talk to Mastodon, Pixelfed, and other platforms — so your community is part of a broader conversation, not a walled garden. WebSocket support will bring live updates to the feed, real-time chat, and a sense of who is present with you right now. Image uploads have a model and a service already written but need an endpoint and storage configuration before they can be used. Seed data with sample users, posts, communities, and tags will help new instances feel lived-in and welcoming from day one. Test coverage is healthy on the backend but still needs love on the frontend, and a CI/CD pipeline using Forgejo Actions will make sure every change is solid before it reaches real users.
 
 ## What We Just Wrapped Up
